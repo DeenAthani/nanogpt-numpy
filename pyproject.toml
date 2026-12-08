@@ -1,0 +1,9 @@
+[project]
+name = "nanogpt-numpy"
+version = "0.1.0"
+description = "A pure-NumPy GPT engine with RoPE, RMSNorm, SwiGLU, and PowLU"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "numpy>=2.5.5",
+]
